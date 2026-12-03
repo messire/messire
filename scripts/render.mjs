@@ -104,7 +104,17 @@ function lightSvg(svg){
  return svg.replace(/(fill|stroke|stop-color)="(#[0-9a-fA-F]{6})"/g,(_,a,c)=>`${a}="${colors[c.toLowerCase()]||c}"`).replace(/(<style>)([\s\S]*?)(<\/style>)/g,(_,a,s,z)=>a+s.replace(/#[0-9a-fA-F]{6}\b/g,c=>colors[c.toLowerCase()]||c)+z);
 }
 function adaptiveReadme(readme){
- return readme.replace(/<img src="(assets\/(?!00-banner\.svg)[^"]+\.svg)"([^>]*?)\/>/g,(_,src,attrs)=>`<img src="${src}#gh-dark-mode-only"${attrs}/><img src="${src.replace(/\.svg$/,"-light.svg")}#gh-light-mode-only"${attrs}/>`).replace("Dark Night City panels on both GitHub themes. Outer borders adapt to prefers-color-scheme.","Dark banner; GitHub theme-context fragments select the panel palette.");
+ const themed=(src,attrs,url)=>{
+  const imageBase="https://raw.githubusercontent.com/messire/messire/main/";
+  const assetLink="https://github.com/messire/messire/blob/main/";
+  return ["dark","light"].map(mode=>{
+   const file=mode==="dark"?src:src.replace(/\.svg$/,"-light.svg");
+   const marker="#gh-"+mode+"-mode-only";
+   const target=url||assetLink+file;
+   return `<a href="${target}${marker}"><img src="${imageBase+file+marker}"${attrs}/></a>`;
+  }).join("\n");
+ };
+ return readme.replace(/<a href="([^"]+)"><img src="(assets\/(?!00-banner\.svg)[^"]+\.svg)"([^>]*?)\/><\/a>|<img src="(assets\/(?!00-banner\.svg)[^"]+\.svg)"([^>]*?)\/>/g,(_,url,linked,linkedAttrs,plain,plainAttrs)=>themed(linked||plain,linkedAttrs||plainAttrs,url)).replace("Dark Night City panels on both GitHub themes. Outer borders adapt to prefers-color-scheme.","Dark banner; theme-context fragments on separate anchors and absolute image URLs.");
 }
 function output(cfg,d){if(d.privateAggregates)d={...d,...d.privateAggregates};const files=render(cfg,d);for(const [name,content] of Object.entries(files)){if(name!=="assets/00-banner.svg")files[name.replace(/\.svg$/,"-light.svg")]=lightSvg(content);}return {...files,"README.md":adaptiveReadme(makeReadme(cfg,d))};}
 const cfg=JSON.parse(fs.readFileSync('config.json','utf8'));const d=JSON.parse(fs.readFileSync('data/snapshot.json','utf8'));for(const [name,content] of Object.entries(output(cfg,d))){fs.mkdirSync(path.dirname(name),{recursive:true});fs.writeFileSync(name,content+'\n');}
