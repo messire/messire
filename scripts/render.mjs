@@ -90,4 +90,21 @@ function makeReadme(cfg,d){
  full("04-telemetry","System telemetry — public GitHub data, automatically refreshed");full("05-log","Recent public commits");lines.push("</div>","","<details><summary>Public commit links</summary>","");for(let e of (d.logs||[]).slice(0,10))lines.push(`- [${e.repo} · ${e.sha.slice(0,7)}](${e.url})`);lines.push("","</details>","","<div align=\"center\">");full("06-research","Research Lab");full("07-network","Network Map");lines.push("</div>","", "<!-- Dark Night City panels on both GitHub themes. Outer borders adapt to prefers-color-scheme. -->","");
  return lines.join("\n");
 }
-const cfg=JSON.parse(fs.readFileSync('config.json','utf8'));const d=JSON.parse(fs.readFileSync('data/snapshot.json','utf8'));for(const [name,content] of Object.entries({...render(cfg,d),'README.md':makeReadme(cfg,d)})){fs.mkdirSync(path.dirname(name),{recursive:true});fs.writeFileSync(name,content+'\n');}
+function lightSvg(svg){
+ const colors={
+ "#0d1015":"#f6f8fa","#15191f":"#ffffff","#49402b":"#c8cdd3","#52472d":"#c8cdd3","#68717a":"#c8cdd3",
+ "#e2e3dc":"#1f2328","#aaaeb1":"#46525f","#92979b":"#59636e",
+ "#fcee0a":"#806000","#ff415d":"#ba2447","#ff6175":"#b92549","#ff748a":"#b92549","#ff7b83":"#b92549","#ffad54":"#975313","#ffb664":"#975313",
+ "#00e5df":"#00777b","#00c7cc":"#007b80","#48bbc5":"#167783","#66a6e1":"#2865a3","#67bfab":"#237f69","#b89bf0":"#7453b3","#a98aff":"#7453b3","#79dfac":"#237f69","#52636d":"#687783",
+ "#23282d":"#e0e5ea","#15494a":"#b7e4df","#166f70":"#73c7bd","#14a2a1":"#249b98","#b9ffff":"#00b4ad",
+ "#25191f":"#fce8ed","#142729":"#e4f4f2","#26251b":"#faf0d8","#28605c":"#86bab3",
+ "#242a31":"#e0e5ea","#393733":"#c8cdd3","#187a7b":"#329c98","#282a2d":"#d9dee4","#2d2c2b":"#c9d2da"
+ };
+ // Replace only SVG color attribute values and style declarations, not copy.
+ return svg.replace(/(fill|stroke|stop-color)="(#[0-9a-fA-F]{6})"/g,(_,a,c)=>`${a}="${colors[c.toLowerCase()]||c}"`).replace(/(<style>)([\s\S]*?)(<\/style>)/g,(_,a,s,z)=>a+s.replace(/#[0-9a-fA-F]{6}\b/g,c=>colors[c.toLowerCase()]||c)+z);
+}
+function adaptiveReadme(readme){
+ return readme.replace(/<img src="(assets\/(?!00-banner\.svg)[^"]+\.svg)"([^>]*?)\/>/g,(_,src,attrs)=>{let light=src.replace(/\.svg$/,"-light.svg");return `<picture><source media="(prefers-color-scheme: dark)" srcset="${src}"><source media="(prefers-color-scheme: light)" srcset="${light}"><img src="${light}"${attrs}/></picture>`}).replace("Dark Night City panels on both GitHub themes. Outer borders adapt to prefers-color-scheme.","Dark Night City banner in both themes; adaptive dark/light SVG panels.");
+}
+function output(cfg,d){const files=render(cfg,d);for(const [name,content] of Object.entries(files)){if(name!=="assets/00-banner.svg")files[name.replace(/\.svg$/,"-light.svg")]=lightSvg(content);}return {...files,"README.md":adaptiveReadme(makeReadme(cfg,d))};}
+const cfg=JSON.parse(fs.readFileSync('config.json','utf8'));const d=JSON.parse(fs.readFileSync('data/snapshot.json','utf8'));for(const [name,content] of Object.entries(output(cfg,d))){fs.mkdirSync(path.dirname(name),{recursive:true});fs.writeFileSync(name,content+'\n');}
