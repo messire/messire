@@ -44,7 +44,7 @@ function render(cfg,d){
  cfg.projects.forEach((p,i)=>files["assets/project-"+String(i+1).padStart(2,"0")+".svg"]=card(p,i,i<3?272:409,i<3?205:132));
  [["personal","PERSONAL OPERATIONS // ADDITIONAL"],["experimental","EXPERIMENTAL OPERATIONS"],["professional","PROFESSIONAL OPERATIONS"]].forEach(([id,name])=>save("03-"+id,32,label(18,20,name,orange)+ln(Math.min(330,30+name.length*6.4),16,822,16),name));
  // Telemetry
- b=head("04","SYSTEM TELEMETRY",d.sync?"SYNC // "+d.sync.slice(0,10):"AWAITING FIRST SYNC");let stats=[["Public repos",d.publicRepos],["Commits / year",d.commits],["PRs / year",d.prs],["Releases",d.releases],["Closed issues",d.closedIssues],["Current streak",d.currentStreak],["Longest streak",d.longestStreak],["Contributed repos",d.contributedRepos]];
+ b=head("04","SYSTEM TELEMETRY",d.sync?"SYNC // "+d.sync.slice(0,10):"AWAITING FIRST SYNC");let stats=[[d.scope==="authorized"?"Repositories":"Public repos",d.scope==="authorized"?d.totalRepos:d.publicRepos],["Commits / year",d.commits],["PRs / year",d.prs],["Releases",d.releases],["Closed issues",d.closedIssues],["Current streak",d.currentStreak],["Longest streak",d.longestStreak],["Contributed repos",d.contributedRepos]];
  stats.forEach(([n,v],i)=>{let x=18+i%4*202,y=41+Math.floor(i/4)*49;b+=rect(x,y,194,43,panel,line)+txt(x+9,y+25,fmt(v),19,teal,700,true)+txt(x+9,y+37,n,9,muted)});
  b+=label(18,158,"ACTIVITY MATRIX",yellow)+end(822,158,d.calendar?.length?"CONTRIBUTIONS // 365 DAYS":"AWAITING CALENDAR SYNC");
  const days=d.calendar||[],weeks=[];if(days.length){let week=[];for(let day of days){if(day.weekday===0&&week.length){weeks.push(week);week=[]}week.push(day)}if(week.length)weeks.push(week)}let maxweek=Math.max(53,weeks.length),step=14.4,originX=48,originY=184;const pal=["#23282d","#15494a","#166f70","#14a2a1","#00e5df"];
@@ -52,7 +52,7 @@ function render(cfg,d){
  ["MON","WED","FRI"].forEach((s,i)=>b+=label(18,originY+23+i*26.8,s));
  let prev="";weeks.forEach((week,x)=>{let date=week[0]?.date;if(!date)return;let mo=date.slice(0,7);if(mo!==prev){b+=txt(originX+x*step,176,new Date(date+"T12:00:00Z").toLocaleString("en-US",{month:"short",timeZone:"UTC"}).toUpperCase(),8,muted,400,true);prev=mo}});
  b+=label(18,291,"NETWORK SIGNAL PROPAGATION · ANNUAL CONTRIBUTIONS");
- b+=ln(18,302,822,302)+label(18,320,"LANGUAGE DISTRIBUTION",yellow)+end(822,320,d.languages?.length?"PUBLIC OWNED REPOS · BYTES":"AWAITING LANGUAGE SYNC");
+ b+=ln(18,302,822,302)+label(18,320,"LANGUAGE DISTRIBUTION",yellow)+end(822,320,d.languages?.length?(d.scope==="authorized"?"AUTHORIZED OWNED REPOS · BYTES":"PUBLIC OWNED REPOS · BYTES"):"AWAITING LANGUAGE SYNC");
  let lang=d.languages||[];let lcol=["#00e5df","#ff6175","#ffad54","#a98aff","#79dfac","#52636d"],total=lang.reduce((s,a)=>s+a[1],0),lx=18;
  if(total){lang.forEach(([n,v],i)=>{let width=804*v/total;b+=rect(lx,331,width,9,lcol[i%6],"none");lx+=width});let x=18;lang.forEach(([n,v],i)=>{let s=n+" "+(v/total*100).toFixed(1)+"%";b+=rect(x,352,7,7,lcol[i%6],"none")+txt(x+11,359,s,10,muted);x+=s.length*5.4+24})}else b+=rect(18,331,804,9,"#242a31","none")+label(18,359,"NO LANGUAGE DATA YET");
  b+=ln(18,372,822,372)+label(18,392,"DEVELOPMENT ACTIVITY",yellow)+label(430,392,"CIRCADIAN ACTIVITY",yellow);
@@ -87,7 +87,7 @@ function makeReadme(cfg,d){
  const full=(n,alt)=>lines.push(img("assets/"+n+".svg",alt));
  full("00-banner","KHAGEN — SOFTWARE ENGINEER / NETRUNNER");full("01-identity","Operator dossier: 15+ years, software engineering, architecture, AI agent orchestration and SRE");full("02-cyberdeck","Cyberdeck — 102 technologies and engineering competencies");full("03-operations","Active Operations");
  for(let i=0;i<cfg.projects.length;i++){if(i===3)full("03-personal","Personal operations");if(i===9)full("03-experimental","Experimental operations");if(i===11)full("03-professional","Professional operations");let p=cfg.projects[i];lines.push(img("assets/project-"+String(i+1).padStart(2,"0")+".svg",p[0]+" — "+p[2],i<3?272:409,p[5]))}
- full("04-telemetry","System telemetry — public GitHub data, automatically refreshed");full("05-log","Recent public commits");lines.push("</div>","","<details><summary>Public commit links</summary>","");for(let e of (d.logs||[]).slice(0,10))lines.push(`- [${e.repo} · ${e.sha.slice(0,7)}](${e.url})`);lines.push("","</details>","","<div align=\"center\">");full("06-research","Research Lab");full("07-network","Network Map");lines.push("</div>","", "<!-- Dark Night City panels on both GitHub themes. Outer borders adapt to prefers-color-scheme. -->","");
+ full("04-telemetry","System telemetry — aggregate GitHub data, automatically refreshed");full("05-log","Recent public commits");lines.push("</div>","","<details><summary>Public commit links</summary>","");for(let e of (d.logs||[]).slice(0,10))lines.push(`- [${e.repo} · ${e.sha.slice(0,7)}](${e.url})`);lines.push("","</details>","","<div align=\"center\">");full("06-research","Research Lab");full("07-network","Network Map");lines.push("</div>","", "<!-- Dark Night City panels on both GitHub themes. Outer borders adapt to prefers-color-scheme. -->","");
  return lines.join("\n");
 }
 function lightSvg(svg){
@@ -106,5 +106,5 @@ function lightSvg(svg){
 function adaptiveReadme(readme){
  return readme.replace(/<img src="(assets\/(?!00-banner\.svg)[^"]+\.svg)"([^>]*?)\/>/g,(_,src,attrs)=>{let light=src.replace(/\.svg$/,"-light.svg");return `<picture><source media="(prefers-color-scheme: dark)" srcset="${src}"><source media="(prefers-color-scheme: light)" srcset="${light}"><img src="${light}"${attrs}/></picture>`}).replace("Dark Night City panels on both GitHub themes. Outer borders adapt to prefers-color-scheme.","Dark Night City banner in both themes; adaptive dark/light SVG panels.");
 }
-function output(cfg,d){const files=render(cfg,d);for(const [name,content] of Object.entries(files)){if(name!=="assets/00-banner.svg")files[name.replace(/\.svg$/,"-light.svg")]=lightSvg(content);}return {...files,"README.md":adaptiveReadme(makeReadme(cfg,d))};}
+function output(cfg,d){if(d.privateAggregates)d={...d,...d.privateAggregates};const files=render(cfg,d);for(const [name,content] of Object.entries(files)){if(name!=="assets/00-banner.svg")files[name.replace(/\.svg$/,"-light.svg")]=lightSvg(content);}return {...files,"README.md":adaptiveReadme(makeReadme(cfg,d))};}
 const cfg=JSON.parse(fs.readFileSync('config.json','utf8'));const d=JSON.parse(fs.readFileSync('data/snapshot.json','utf8'));for(const [name,content] of Object.entries(output(cfg,d))){fs.mkdirSync(path.dirname(name),{recursive:true});fs.writeFileSync(name,content+'\n');}

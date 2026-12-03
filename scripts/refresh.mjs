@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {collectAccountMetrics} from './account-metrics.mjs';
 const token=process.env.GITHUB_TOKEN;
 if(!token)throw new Error('GITHUB_TOKEN required');
 const user='messire', now=new Date(), since=new Date(now);since.setUTCDate(since.getUTCDate()-364);
@@ -37,4 +38,10 @@ try{
  let best=0,run=0;for(const a of data.calendar){run=a.count?run+1:0;best=Math.max(best,run)}data.longestStreak=best;
  let i=data.calendar.length-1; if(i>=0&&!data.calendar[i].count)i--;let streak=0;for(;i>=0&&data.calendar[i].count;i--)streak++;data.currentStreak=streak;
 }catch(e){console.warn(String(e))}
+// Recompute opt-in aggregate data each run. Fail closed to public metrics.
+delete data.privateAggregates;
+if(process.env.PROFILE_METRICS_TOKEN){
+ try{data.privateAggregates=await collectAccountMetrics(process.env.PROFILE_METRICS_TOKEN,user,now,since);console.log('Authorized aggregate metrics collected.')}
+ catch{console.warn('Authorized metrics unavailable; using public metrics only. Check token permissions and access.')}
+}
 data.sync=now.toISOString();fs.writeFileSync('data/snapshot.json',JSON.stringify(data,null,2)+'\n');
