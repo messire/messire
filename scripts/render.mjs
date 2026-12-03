@@ -103,18 +103,31 @@ function lightSvg(svg){
  // Replace only SVG color attribute values and style declarations, not copy.
  return svg.replace(/(fill|stroke|stop-color)="(#[0-9a-fA-F]{6})"/g,(_,a,c)=>`${a}="${colors[c.toLowerCase()]||c}"`).replace(/(<style>)([\s\S]*?)(<\/style>)/g,(_,a,s,z)=>a+s.replace(/#[0-9a-fA-F]{6}\b/g,c=>colors[c.toLowerCase()]||c)+z);
 }
-function adaptiveReadme(readme){
- const themed=(src,attrs,url)=>{
-  const imageBase="https://raw.githubusercontent.com/messire/messire/main/";
-  const assetLink="https://github.com/messire/messire/blob/main/";
-  return ["dark","light"].map(mode=>{
-   const file=mode==="dark"?src:src.replace(/\.svg$/,"-light.svg");
-   const marker="#gh-"+mode+"-mode-only";
-   const target=url||assetLink+file;
-   return `<a href="${target}${marker}"><img src="${imageBase+file+marker}"${attrs}/></a>`;
-  }).join("\n");
- };
- return readme.replace(/<a href="([^"]+)"><img src="(assets\/(?!00-banner\.svg)[^"]+\.svg)"([^>]*?)\/><\/a>|<img src="(assets\/(?!00-banner\.svg)[^"]+\.svg)"([^>]*?)\/>/g,(_,url,linked,linkedAttrs,plain,plainAttrs)=>themed(linked||plain,linkedAttrs||plainAttrs,url)).replace("Dark Night City panels on both GitHub themes. Outer borders adapt to prefers-color-scheme.","Dark banner; theme-context fragments on separate anchors and absolute image URLs.");
+function adaptiveSvg(svg){
+ const pairs=new Map();
+ for(const m of svg.matchAll(/\b(fill|stroke|stop-color)="(#[0-9a-fA-F]{6})"/g)){
+  const attr=m[1],dark=m[2];
+  const sample=attr+'="'+dark+'"';
+  const light=lightSvg(sample).match(/="(#[0-9a-fA-F]{6})"/)?.[1];
+  if(light&&light!==dark)pairs.set(attr+'|'+dark,`[${attr}="${dark}"]{${attr}:${light}}`);
+ }
+ // This media query runs inside the external SVG document, not the parent
+ // HTML picture element. Browsers can inherit the embedding color-scheme.
+ const rules=`<style>@media (prefers-color-scheme: light){${[...pairs.values()].join("")}.outer{stroke:#c8cdd3}}</style>`;
+ return svg.replace(/(<\/title>)/,'$1'+rules);
 }
-function output(cfg,d){if(d.privateAggregates)d={...d,...d.privateAggregates};const files=render(cfg,d);for(const [name,content] of Object.entries(files)){if(name!=="assets/00-banner.svg")files[name.replace(/\.svg$/,"-light.svg")]=lightSvg(content);}return {...files,"README.md":adaptiveReadme(makeReadme(cfg,d))};}
+function adaptiveReadme(readme){
+ return readme.replace(/(<img src="assets\/)(?!00-banner\.svg)([^"]+)\.svg"/g,'$1$2-adaptive.svg"')
+ .replace("Dark Night City panels on both GitHub themes. Outer borders adapt to prefers-color-scheme.","Dark banner; one adaptive SVG per panel with an internal light-mode palette.");
+}
+function output(cfg,d){
+ if(d.privateAggregates)d={...d,...d.privateAggregates};
+ const files=render(cfg,d);
+ for(const [name,content] of Object.entries(files)){
+  if(name==="assets/00-banner.svg")continue;
+  files[name.replace(/\.svg$/,"-light.svg")]=lightSvg(content);
+  files[name.replace(/\.svg$/,"-adaptive.svg")]=adaptiveSvg(content);
+ }
+ return {...files,"README.md":adaptiveReadme(makeReadme(cfg,d))};
+}
 const cfg=JSON.parse(fs.readFileSync('config.json','utf8'));const d=JSON.parse(fs.readFileSync('data/snapshot.json','utf8'));for(const [name,content] of Object.entries(output(cfg,d))){fs.mkdirSync(path.dirname(name),{recursive:true});fs.writeFileSync(name,content+'\n');}
