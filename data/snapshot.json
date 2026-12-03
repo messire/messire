@@ -1,0 +1,94 @@
+{
+  "publicRepos": 11,
+  "logs": [
+    {
+      "repo": "lupx-wallet",
+      "date": "2026-12-03T14:18:20Z",
+      "message": "Release v0.8.0: мультивалютные кошельки, долг = фонд (#43)",
+      "sha": "ea353488e4c0b3ecb8bb0939efea7c8ea3355f5b",
+      "url": "https://github.com/messire/lupx-wallet/commit/ea353488e4c0b3ecb8bb0939efea7c8ea3355f5b"
+    },
+    {
+      "repo": "netrunner-deck",
+      "date": "2026-12-02T00:05:09Z",
+      "message": "fix(chat): say why a file could not be attached (old deck-server)",
+      "sha": "c2c7919850b62bf20f2dcceee1f94212a2ed580f",
+      "url": "https://github.com/messire/netrunner-deck/commit/c2c7919850b62bf20f2dcceee1f94212a2ed580f"
+    },
+    {
+      "repo": "netrunner-deck",
+      "date": "2026-12-01T23:53:34Z",
+      "message": "feat(chat): attach any file in a deck-server chat",
+      "sha": "684264f1e006b6e420786d379fd0abd670fb3768",
+      "url": "https://github.com/messire/netrunner-deck/commit/684264f1e006b6e420786d379fd0abd670fb3768"
+    },
+    {
+      "repo": "lupx-wallet",
+      "date": "2026-12-01T22:46:25Z",
+      "message": "Release v0.7.0: сумма для этого и всех следующих платежей (#34)",
+      "sha": "a60600e69a2b7704ce030da4b971b858823b41bc",
+      "url": "https://github.com/messire/lupx-wallet/commit/a60600e69a2b7704ce030da4b971b858823b41bc"
+    },
+    {
+      "repo": "netrunner-deck",
+      "date": "2026-12-01T15:45:46Z",
+      "message": "chore: replace work-environment details in tests and docs with neutral placeholders",
+      "sha": "8981a25379ff3c040d873ff5e5c84546d44789c6",
+      "url": "https://github.com/messire/netrunner-deck/commit/8981a25379ff3c040d873ff5e5c84546d44789c6"
+    },
+    {
+      "repo": "lupx-wallet",
+      "date": "2026-12-01T12:08:30Z",
+      "message": "Release v0.6.0: платежи по числу месяца, перетаскивание, PWA (#29)",
+      "sha": "8d0613b80b4c2c9591a92188bcca5c33c931fbeb",
+      "url": "https://github.com/messire/lupx-wallet/commit/8d0613b80b4c2c9591a92188bcca5c33c931fbeb"
+    },
+    {
+      "repo": "reclaim",
+      "date": "2026-12-01T11:45:46Z",
+      "message": "Cleanup: no freeze on large runs, explicit selection, per-category activity; version 0.3.2 (#19)",
+      "sha": "9e8d37cf297404f1e4fe789d89c7a0583ba4391b",
+      "url": "https://github.com/messire/reclaim/commit/9e8d37cf297404f1e4fe789d89c7a0583ba4391b"
+    },
+    {
+      "repo": "reclaim",
+      "date": "2026-11-23T18:52:49Z",
+      "message": "Disk usage: folder dialog opens in front of the window; version 0.3.1 (#18)",
+      "sha": "717f0a128ed43a110daabb67448659ff74ed08af",
+      "url": "https://github.com/messire/reclaim/commit/717f0a128ed43a110daabb67448659ff74ed08af"
+    },
+    {
+      "repo": "reclaim",
+      "date": "2026-11-23T16:44:07Z",
+      "message": "Disk usage: Disk / Folder mode switch, Export CSV removed from the window (#17)",
+      "sha": "cc3de9486fa1a9f2358448551a60a26b470214da",
+      "url": "https://github.com/messire/reclaim/commit/cc3de9486fa1a9f2358448551a60a26b470214da"
+    },
+    {
+      "repo": "desktop-organizer",
+      "date": "2026-11-23T13:33:56Z",
+      "message": "docs: drop comparisons and store publication claims from README (#2)",
+      "sha": "7f3b39046bcd1623e3ccfa44480c210f48b46996",
+      "url": "https://github.com/messire/desktop-organizer/commit/7f3b39046bcd1623e3ccfa44480c210f48b46996"
+    }
+  ],
+  "sync": "2026-12-03T15:00:00Z",
+  "projectActivity": {
+    "lupx-wallet": {
+      "count": 3,
+      "latest": "2026-12-03T14:18:20Z"
+    },
+    "netrunner-deck": {
+      "count": 3,
+      "latest": "2026-12-02T00:05:09Z"
+    },
+    "reclaim": {
+      "count": 3,
+      "latest": "2026-12-01T11:45:46Z"
+    },
+    "desktop-organizer": {
+      "count": 1,
+      "latest": "2026-11-23T13:33:56Z"
+    }
+  }
+}

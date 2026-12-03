@@ -1,0 +1,287 @@
+{
+  "modules": [
+    [
+      "CORE SYSTEMS",
+      [
+        "C#",
+        "SQL",
+        "Python",
+        "Rust",
+        ".NET",
+        ".NET Framework",
+        "ASP.NET Core",
+        "Node.js",
+        "REST",
+        "gRPC",
+        "GraphQL",
+        "WebSockets",
+        "SignalR"
+      ]
+    ],
+    [
+      "DATA MODULES",
+      [
+        "PostgreSQL",
+        "MS SQL",
+        "Oracle",
+        "MySQL",
+        "SQLite",
+        "MongoDB",
+        "Redis",
+        "LiteDB",
+        "Elasticsearch",
+        "OpenSearch",
+        "pgvector",
+        "EF Core",
+        "Dapper",
+        "ADO.NET",
+        "S3 / MinIO",
+        "SQL Optimization",
+        "Indexing",
+        "Partitioning",
+        "Migrations"
+      ]
+    ],
+    [
+      "VISUAL INTERFACE",
+      [
+        "TypeScript",
+        "JavaScript",
+        "Angular",
+        "React",
+        "Next.js",
+        "WPF",
+        "SolidJS",
+        "Tauri",
+        "xterm.js"
+      ]
+    ],
+    [
+      "INFRASTRUCTURE",
+      [
+        "Docker",
+        "Docker Compose",
+        "Kubernetes",
+        "Helm",
+        "Linux",
+        "Windows Server",
+        "GitHub Actions",
+        "GitLab CI",
+        "Azure DevOps",
+        "Nginx",
+        "Azure",
+        "Vercel",
+        "Supabase",
+        "Terraform",
+        "RabbitMQ",
+        "Kafka",
+        "Windows API"
+      ]
+    ],
+    [
+      "SYSTEM ARCHITECTURE",
+      [
+        "Microservices",
+        "Modular Monolith",
+        "SOA",
+        "Distributed Systems",
+        "Clean Architecture",
+        "Hexagonal",
+        "Onion",
+        "DDD",
+        "CQRS",
+        "Event Sourcing",
+        "Event-Driven",
+        "Saga",
+        "Outbox / Inbox",
+        "Pub/Sub",
+        "SOLID",
+        "Resilience Patterns",
+        "Scalability",
+        "High Availability",
+        "Fault Tolerance",
+        "OAuth 2.0",
+        "OIDC",
+        "JWT",
+        "RBAC"
+      ]
+    ],
+    [
+      "NEURAL SYSTEMS",
+      [
+        "LLM",
+        "AI Agents",
+        "Agent Orchestration",
+        "Context Engineering",
+        "Prompt Engineering",
+        "Claude Code",
+        "Memory Systems"
+      ]
+    ],
+    [
+      "SYSTEM RELIABILITY",
+      [
+        "SRE",
+        "Incident Response",
+        "Root Cause Analysis",
+        "Automation",
+        "Datadog",
+        "Prometheus",
+        "Grafana",
+        "OpenTelemetry"
+      ]
+    ],
+    [
+      "QUALITY ASSURANCE",
+      [
+        "Unit Testing",
+        "Integration Testing",
+        "Code Review",
+        "Performance Analysis",
+        "Static Analysis",
+        "Playwright"
+      ]
+    ]
+  ],
+  "projects": [
+    [
+      "NETRUNNER DECK",
+      "Agent control center",
+      "Graphical desktop client for AI agents, terminal sessions and workspaces.",
+      "Rust · Tauri · SolidJS · TypeScript",
+      "netrunner-deck",
+      "https://github.com/messire/netrunner-deck",
+      "public"
+    ],
+    [
+      "VESPERA",
+      "Autonomous AI persona",
+      "Configurable personality, social memory and proactive interaction.",
+      "LLM · Behavioral modeling · Telegram",
+      null,
+      null,
+      "private"
+    ],
+    [
+      "RECLAIM",
+      "System resource management",
+      "Offline-first memory diagnostics, resource monitoring and storage analysis.",
+      "Rust · Windows API",
+      "reclaim",
+      "https://github.com/messire/reclaim",
+      "public"
+    ],
+    [
+      "HERDR-PUNK",
+      "Customized runtime fork",
+      "Early exploration of agent management by modifying Herdr itself.",
+      "Rust · TUI · Herdr",
+      "herdr-punk",
+      "https://github.com/messire/herdr-punk",
+      "fork"
+    ],
+    [
+      "LUPX WALLET",
+      "Personal finance",
+      "Multi-currency wallets, transactions, budgeting and financial planning.",
+      ".NET · Angular · PostgreSQL",
+      "lupx-wallet",
+      "https://github.com/messire/lupx-wallet",
+      "public"
+    ],
+    [
+      "DESKTOP ORGANIZER",
+      "Workspace management",
+      "Native Windows panels, workspace layouts and live folder portals.",
+      ".NET · WPF · Windows API",
+      "desktop-organizer",
+      "https://github.com/messire/desktop-organizer",
+      "public"
+    ],
+    [
+      "LUPX BOOKMARK",
+      "Browser extension",
+      "Local-first visual bookmark manager and customizable new-tab layouts.",
+      "React · TypeScript · Chrome API",
+      "lupx-bookmark",
+      "https://github.com/messire/lupx-bookmark",
+      "public"
+    ],
+    [
+      "KHAGENDEV",
+      "Content platform",
+      "Engineering portfolio, content API and separate administration UI.",
+      "Angular · .NET · PostgreSQL",
+      null,
+      "https://khagendev.com",
+      "website"
+    ],
+    [
+      "CV PLATFORM",
+      "Document generation",
+      "Profile management and dynamic résumé generation.",
+      ".NET · React · MongoDB · PostgreSQL",
+      "cva-back",
+      "https://github.com/messire/cva-back",
+      "public"
+    ],
+    [
+      "FRIDAY",
+      "Cognitive architecture",
+      "Persistent identity, episodic memory and rule-based personality evolution.",
+      "Stateful AI · Memory systems",
+      null,
+      null,
+      "private"
+    ],
+    [
+      "NETRUNNER RUNTIME",
+      "Agent orchestration runtime",
+      "Server-side agent sessions and execution workflows; part of Netrunner Deck.",
+      "Rust · Agent lifecycle · Distributed systems",
+      "netrunner-deck",
+      "https://github.com/messire/netrunner-deck/tree/main/server",
+      "public"
+    ],
+    [
+      "INCIDENT RESPONDER",
+      "Professional operation",
+      "AI-assisted incident investigation, correlation, deduplication and remediation.",
+      "SRE · AI Agents · Observability",
+      null,
+      null,
+      "professional"
+    ],
+    [
+      "PITCHY",
+      "Recruitment platform",
+      "Video-first matching of candidates and recruiters via professional pitches and challenges.",
+      "Next.js · TypeScript · Supabase · Stripe",
+      null,
+      null,
+      "private"
+    ]
+  ],
+  "research": [
+    [
+      "AGENT ORCHESTRATION",
+      "Multi-agent coordination, distributed execution, autonomous workflows"
+    ],
+    [
+      "COGNITIVE ARCHITECTURE",
+      "Persistent identity, behavioral models, personality evolution"
+    ],
+    [
+      "MEMORY SYSTEMS",
+      "Long-term memory, context retrieval, knowledge representation"
+    ],
+    [
+      "SELF-HEALING SYSTEMS",
+      "Automated diagnostics, incident resolution, adaptive reliability"
+    ],
+    [
+      "AI-NATIVE ENGINEERING",
+      "Agent-driven development, harness engineering, context management"
+    ]
+  ]
+}
