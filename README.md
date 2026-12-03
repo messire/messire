@@ -45,3 +45,4 @@
 </div>
 
 <!-- Dark banner; one adaptive SVG per panel with an internal light-mode palette. -->
+
