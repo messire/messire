@@ -27,21 +27,18 @@ if(commits.length){
  for(const c of unique){const p=Object.fromEntries(local.formatToParts(new Date(c.date)).map(x=>[x.type,x.value]));const key=p.year+'-'+p.month;if(months.has(key))months.get(key)[1]++;const k=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(p.weekday);if(k>=0)circ[k][Number(p.hour)]++}
  data.months=[...months.values()];data.circadian=circ;data.commitCoverage=(complete?'PUBLIC DEFAULT-BRANCH COMMITS':'PARTIAL PUBLIC DEFAULT-BRANCH COMMITS')+' · 365 DAYS';
 }
+// REST is authoritative for both public and authorized owned-repository metrics.
+// GraphQL contribution calendars can return zero despite nonempty commit history.
 try{
- const query='query($login:String!,$from:DateTime!,$to:DateTime!){user(login:$login){issues(states:CLOSED){totalCount} repositoriesContributedTo(first:1,contributionTypes:[COMMIT,ISSUE,PULL_REQUEST,REPOSITORY]){totalCount} contributionsCollection(from:$from,to:$to){totalCommitContributions totalPullRequestContributions contributionCalendar{weeks{contributionDays{date weekday contributionCount contributionLevel}}}}}}';
- const response=await fetch('https://api.github.com/graphql',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({query,variables:{login:user,from:since.toISOString(),to:now.toISOString()}})});
- const j=await response.json();if(!response.ok||j.errors||!j.data?.user)throw new Error('Contribution query unavailable: '+JSON.stringify(j.errors||response.status));
- const u=j.data.user,c=u.contributionsCollection;
- data.commits=c.totalCommitContributions;data.prs=c.totalPullRequestContributions;data.closedIssues=u.issues.totalCount;data.contributedRepos=u.repositoriesContributedTo.totalCount;
- const levels={NONE:0,FIRST_QUARTILE:1,SECOND_QUARTILE:2,THIRD_QUARTILE:3,FOURTH_QUARTILE:4};
- data.calendar=c.contributionCalendar.weeks.flatMap(w=>w.contributionDays.map(a=>({date:a.date,weekday:a.weekday,count:a.contributionCount,level:levels[a.contributionLevel]||0})));
- let best=0,run=0;for(const a of data.calendar){run=a.count?run+1:0;best=Math.max(best,run)}data.longestStreak=best;
- let i=data.calendar.length-1; if(i>=0&&!data.calendar[i].count)i--;let streak=0;for(;i>=0&&data.calendar[i].count;i--)streak++;data.currentStreak=streak;
-}catch(e){console.warn(String(e))}
-// Recompute opt-in aggregate data each run. Fail closed to public metrics.
+ const p=await collectAccountMetrics(token,user,now,since,{publicOnly:true});
+ Object.assign(data,p);
+}catch{console.warn('Public aggregate collection unavailable. Keeping public commit sample.')}
 delete data.privateAggregates;
 if(process.env.PROFILE_METRICS_TOKEN){
- try{data.privateAggregates=await collectAccountMetrics(process.env.PROFILE_METRICS_TOKEN,user,now,since);console.log('Authorized aggregate metrics collected.')}
- catch{console.warn('Authorized metrics unavailable; using public metrics only. Check token permissions and access.')}
+ try{
+  const a=await collectAccountMetrics(process.env.PROFILE_METRICS_TOKEN,user,now,since);
+  if(a.commits<(data.commits||0)||a.prs<(data.prs||0)||a.totalRepos<data.publicRepos)throw new Error('Incomplete authorized coverage');
+  data.privateAggregates=a;console.log('Authorized aggregate metrics collected.');
+ }catch{console.warn('Authorized metrics unavailable or incomplete; using public metrics only.')}
 }
 data.sync=now.toISOString();fs.writeFileSync('data/snapshot.json',JSON.stringify(data,null,2)+'\n');

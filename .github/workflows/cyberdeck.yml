@@ -17,12 +17,14 @@ concurrency:
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Test aggregate collector
+        run: node scripts/account-metrics.test.mjs
       - name: Retrieve GitHub metrics
         run: node scripts/refresh.mjs
         env:

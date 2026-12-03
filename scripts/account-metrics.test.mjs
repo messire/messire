@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import {aggregateCalendar,collectAccountMetrics} from './account-metrics.mjs';
+const now=new Date('2026-12-03T20:00:00Z'),since=new Date('2026-12-01T00:00:00Z');
+const a=aggregateCalendar(new Map([['2026-12-01',2],['2026-12-02',1]]),since,now);
+assert.equal(a.calendar.length,3);assert.equal(a.calendar.reduce((s,d)=>s+d.count,0),3);assert.equal(a.currentStreak,2);assert.equal(a.longestStreak,2);
+const login='messire';
+globalThis.fetch=async input=>{
+ const u=new URL(input),p=u.pathname;
+ let value;
+ if(p==='/user')value={login};
+ else if(p==='/user/repos')value=[{name:'secret-test',full_name:'messire/secret-test',owner:{login},private:true,fork:false,has_issues:true}];
+ else if(p.endsWith('/languages'))value={'C#':100};
+ else if(p.endsWith('/releases'))value=[{draft:false,prerelease:false}];
+ else if(p.endsWith('/commits'))value=[{sha:'private-sha',author:{login},commit:{author:{date:'2026-12-02T08:00:00Z'},message:'PRIVATE MESSAGE'}}];
+ else if(p.endsWith('/pulls'))value=[{user:{login},created_at:'2026-12-03T10:00:00Z',title:'PRIVATE TITLE'}];
+ else if(p.endsWith('/issues'))value=[{user:{login},state:'closed'}];
+ else throw Error('Unexpected test request');
+ return {ok:true,json:async()=>value};
+};
+const d=await collectAccountMetrics('test-token',login,now,since);
+assert.equal(d.totalRepos,1);assert.equal(d.commits,1);assert.equal(d.prs,1);assert.equal(d.contributedRepos,1);assert.equal(d.calendar.reduce((s,a)=>s+a.count,0),2);assert.equal(d.currentStreak,2);assert.equal(d.circadian.flat().reduce((s,n)=>s+n,0),1);
+assert(!/secret-test|private-sha|PRIVATE MESSAGE|PRIVATE TITLE|test-token/.test(JSON.stringify(d)));
+console.log('REST aggregates and privacy tests passed');
