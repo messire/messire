@@ -1,42 +1,10 @@
-name: Refresh Night City Cyberdeck
+name: Legacy Cyberdeck refresh (retired)
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '23 */6 * * *'
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/cyberdeck.yml'
-      - 'scripts/**'
-      - 'config.json'
 permissions:
-  contents: write
-concurrency:
-  group: cyberdeck-refresh
-  cancel-in-progress: false
+  contents: read
 jobs:
-  refresh:
+  retired:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - name: Test aggregate collector
-        run: node scripts/account-metrics.test.mjs
-      - name: Retrieve GitHub metrics
-        run: node scripts/refresh.mjs
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PROFILE_METRICS_TOKEN: ${{ secrets.PROFILE_METRICS_TOKEN }}
-      - name: Render SVG assets
-        run: node scripts/render.mjs
-      - name: Commit generated assets
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md assets data/snapshot.json
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'chore: refresh Cyberdeck telemetry [skip ci]'
-          git push origin HEAD:main
+      - run: echo "Legacy generator retired. Profile assets are published by the private collector."
