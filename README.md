@@ -26,6 +26,9 @@
 
 <details><summary>Public commit links</summary>
 
+- [lupx-wallet · 80ca8f7](https://github.com/messire/lupx-wallet/commit/80ca8f74bcdf48c98588cc72d383fcc6704a4699)
+- [lupx-wallet · 7e94da6](https://github.com/messire/lupx-wallet/commit/7e94da65b0d3133e0d95a57a5c8d64503489380d)
+- [lupx-wallet · 6ece97a](https://github.com/messire/lupx-wallet/commit/6ece97a754c39377297fea0fccbb99812adc1bb8)
 - [lupx-wallet · ea35348](https://github.com/messire/lupx-wallet/commit/ea353488e4c0b3ecb8bb0939efea7c8ea3355f5b)
 - [netrunner-deck · c2c7919](https://github.com/messire/netrunner-deck/commit/c2c7919850b62bf20f2dcceee1f94212a2ed580f)
 - [netrunner-deck · 684264f](https://github.com/messire/netrunner-deck/commit/684264f1e006b6e420786d379fd0abd670fb3768)
@@ -33,9 +36,6 @@
 - [netrunner-deck · 8981a25](https://github.com/messire/netrunner-deck/commit/8981a25379ff3c040d873ff5e5c84546d44789c6)
 - [lupx-wallet · 8d0613b](https://github.com/messire/lupx-wallet/commit/8d0613b80b4c2c9591a92188bcca5c33c931fbeb)
 - [reclaim · 9e8d37c](https://github.com/messire/reclaim/commit/9e8d37cf297404f1e4fe789d89c7a0583ba4391b)
-- [netrunner-deck · 52de58b](https://github.com/messire/netrunner-deck/commit/52de58bf5a1eb4d6ba0b11cf64ac3a6a0fc61bb7)
-- [netrunner-deck · bed5a3a](https://github.com/messire/netrunner-deck/commit/bed5a3abfc2fa48871579425b0d8e12b9cfcdd06)
-- [netrunner-deck · 996f0e5](https://github.com/messire/netrunner-deck/commit/996f0e5bf6c97aa4cacf1441b37d3ed7cc3aa55d)
 
 </details>
 
