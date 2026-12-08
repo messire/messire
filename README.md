@@ -26,16 +26,16 @@
 
 <details><summary>Public commit links</summary>
 
+- [lupx-wallet · 6e55c66](https://github.com/messire/lupx-wallet/commit/6e55c661c5638b6d975389dbec6268b6165d563c)
+- [lupx-wallet · 26b1737](https://github.com/messire/lupx-wallet/commit/26b17370fa783bee0bf2ed8a8a3bb6e1769ee1fb)
+- [netrunner-deck · 486e948](https://github.com/messire/netrunner-deck/commit/486e9484e371f98e12bc064afe98a44cf174957c)
+- [lupx-wallet · 34183cf](https://github.com/messire/lupx-wallet/commit/34183cf04b4e47564009493299d8cfbd88f73e24)
 - [lupx-wallet · 237156f](https://github.com/messire/lupx-wallet/commit/237156f4f1b700467e41fe535d26e40d1a985ac4)
 - [lupx-wallet · b0628b6](https://github.com/messire/lupx-wallet/commit/b0628b694055cf7cabe891e25507c1c69f498d00)
 - [lupx-wallet · 80ca8f7](https://github.com/messire/lupx-wallet/commit/80ca8f74bcdf48c98588cc72d383fcc6704a4699)
 - [lupx-wallet · 7e94da6](https://github.com/messire/lupx-wallet/commit/7e94da65b0d3133e0d95a57a5c8d64503489380d)
 - [lupx-wallet · 6ece97a](https://github.com/messire/lupx-wallet/commit/6ece97a754c39377297fea0fccbb99812adc1bb8)
 - [lupx-wallet · ea35348](https://github.com/messire/lupx-wallet/commit/ea353488e4c0b3ecb8bb0939efea7c8ea3355f5b)
-- [netrunner-deck · c2c7919](https://github.com/messire/netrunner-deck/commit/c2c7919850b62bf20f2dcceee1f94212a2ed580f)
-- [netrunner-deck · 684264f](https://github.com/messire/netrunner-deck/commit/684264f1e006b6e420786d379fd0abd670fb3768)
-- [lupx-wallet · a60600e](https://github.com/messire/lupx-wallet/commit/a60600e69a2b7704ce030da4b971b858823b41bc)
-- [netrunner-deck · 8981a25](https://github.com/messire/netrunner-deck/commit/8981a25379ff3c040d873ff5e5c84546d44789c6)
 
 </details>
 
