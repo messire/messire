@@ -14,12 +14,13 @@
 <a href="https://github.com/messire/lupx-bookmark"><img src="assets/project-07-adaptive.svg" width="49%" alt="LUPX BOOKMARK — Local-first visual bookmark manager and customizable new-tab layouts." /></a>
 <a href="https://khagendev.com"><img src="assets/project-08-adaptive.svg" width="49%" alt="KHAGENDEV — Engineering portfolio, content API and separate administration UI." /></a>
 <a href="https://github.com/messire/cva-back"><img src="assets/project-09-adaptive.svg" width="49%" alt="CV PLATFORM — Profile management and dynamic résumé generation." /></a>
+<a href="https://github.com/messire/movie-library"><img src="assets/project-10-adaptive.svg" width="49%" alt="MOVIE LIBRARY — Desktop movie library with integrated HTTP downloads and torrent client." /></a>
 <img src="assets/03-experimental-adaptive.svg" width="100%" alt="Experimental operations" />
-<img src="assets/project-10-adaptive.svg" width="49%" alt="FRIDAY — Persistent identity, episodic memory and rule-based personality evolution." />
-<a href="https://github.com/messire/netrunner-deck/tree/main/server"><img src="assets/project-11-adaptive.svg" width="49%" alt="NETRUNNER RUNTIME — Server-side agent sessions and execution workflows; part of Netrunner Deck." /></a>
+<img src="assets/project-11-adaptive.svg" width="49%" alt="FRIDAY — Persistent identity, episodic memory and rule-based personality evolution." />
+<a href="https://github.com/messire/netrunner-deck/tree/main/server"><img src="assets/project-12-adaptive.svg" width="49%" alt="NETRUNNER RUNTIME — Server-side agent sessions and execution workflows; part of Netrunner Deck." /></a>
 <img src="assets/03-professional-adaptive.svg" width="100%" alt="Professional operations" />
-<img src="assets/project-12-adaptive.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
-<img src="assets/project-13-adaptive.svg" width="49%" alt="PITCHY — Video-first matching of candidates and recruiters via professional pitches and challenges." />
+<img src="assets/project-13-adaptive.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
+<img src="assets/project-14-adaptive.svg" width="49%" alt="PITCHY — Video-first matching of candidates and recruiters via professional pitches and challenges." />
 <img src="assets/04-telemetry-adaptive.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
 <img src="assets/05-log-adaptive.svg" width="100%" alt="Recent public commits" />
 </div>
