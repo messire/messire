@@ -27,6 +27,8 @@
 
 <details><summary>Public commit links</summary>
 
+- [netrunner-deck · af81b7e](https://github.com/messire/netrunner-deck/commit/af81b7e7452677dcd12343c68bbc945301161738)
+- [netrunner-deck · 90eaf20](https://github.com/messire/netrunner-deck/commit/90eaf20b249e7da88c2e8a0b695b99a0134534e5)
 - [movie-library · ab40bf8](https://github.com/messire/movie-library/commit/ab40bf89fb4106245148b9deb247b4a00ecd7579)
 - [movie-library · 617d63e](https://github.com/messire/movie-library/commit/617d63e56d2a93d25a59541672e2158db277bdfe)
 - [movie-library · 47a4c38](https://github.com/messire/movie-library/commit/47a4c38ad69736523bf7aa86b841a583bad6e9e8)
@@ -35,8 +37,6 @@
 - [movie-library · 1a1f04a](https://github.com/messire/movie-library/commit/1a1f04a05f04acc3b34f0a547715dcf30adfaa02)
 - [movie-library · d4dfdef](https://github.com/messire/movie-library/commit/d4dfdefbfe3cf87620fc84f253e39df425ec4009)
 - [movie-library · a7b4b07](https://github.com/messire/movie-library/commit/a7b4b072c6deaf57eabf13fb3a677d4149b19dc9)
-- [movie-library · 137f77d](https://github.com/messire/movie-library/commit/137f77d85f8c9b6759be394b2d14315884e0605a)
-- [movie-library · 0dd72de](https://github.com/messire/movie-library/commit/0dd72de3109e3238e46145ee352edba6506869f3)
 
 </details>
 
