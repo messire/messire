@@ -27,16 +27,16 @@
 
 <details><summary>Public commit links</summary>
 
-- [netrunner-deck · 41fc13c](https://github.com/messire/netrunner-deck/commit/41fc13cb717453c15793a96518739337ad3baaa2)
-- [netrunner-deck · 9a30d4c](https://github.com/messire/netrunner-deck/commit/9a30d4ce818023619361fb92d1dca1688c7652a7)
-- [lupx-wallet · 6e55c66](https://github.com/messire/lupx-wallet/commit/6e55c661c5638b6d975389dbec6268b6165d563c)
-- [lupx-wallet · 26b1737](https://github.com/messire/lupx-wallet/commit/26b17370fa783bee0bf2ed8a8a3bb6e1769ee1fb)
-- [netrunner-deck · 486e948](https://github.com/messire/netrunner-deck/commit/486e9484e371f98e12bc064afe98a44cf174957c)
-- [lupx-wallet · 34183cf](https://github.com/messire/lupx-wallet/commit/34183cf04b4e47564009493299d8cfbd88f73e24)
-- [lupx-wallet · 237156f](https://github.com/messire/lupx-wallet/commit/237156f4f1b700467e41fe535d26e40d1a985ac4)
-- [lupx-wallet · b0628b6](https://github.com/messire/lupx-wallet/commit/b0628b694055cf7cabe891e25507c1c69f498d00)
-- [lupx-wallet · 80ca8f7](https://github.com/messire/lupx-wallet/commit/80ca8f74bcdf48c98588cc72d383fcc6704a4699)
-- [lupx-wallet · 7e94da6](https://github.com/messire/lupx-wallet/commit/7e94da65b0d3133e0d95a57a5c8d64503489380d)
+- [movie-library · ab40bf8](https://github.com/messire/movie-library/commit/ab40bf89fb4106245148b9deb247b4a00ecd7579)
+- [movie-library · 617d63e](https://github.com/messire/movie-library/commit/617d63e56d2a93d25a59541672e2158db277bdfe)
+- [movie-library · 47a4c38](https://github.com/messire/movie-library/commit/47a4c38ad69736523bf7aa86b841a583bad6e9e8)
+- [movie-library · d2a04be](https://github.com/messire/movie-library/commit/d2a04be6a7f6ffec93ccbebaca1f6a82595ac423)
+- [movie-library · 15d236c](https://github.com/messire/movie-library/commit/15d236c79424b3dc9a902d938ebe582a441bf622)
+- [movie-library · 1a1f04a](https://github.com/messire/movie-library/commit/1a1f04a05f04acc3b34f0a547715dcf30adfaa02)
+- [movie-library · d4dfdef](https://github.com/messire/movie-library/commit/d4dfdefbfe3cf87620fc84f253e39df425ec4009)
+- [movie-library · a7b4b07](https://github.com/messire/movie-library/commit/a7b4b072c6deaf57eabf13fb3a677d4149b19dc9)
+- [movie-library · 137f77d](https://github.com/messire/movie-library/commit/137f77d85f8c9b6759be394b2d14315884e0605a)
+- [movie-library · 0dd72de](https://github.com/messire/movie-library/commit/0dd72de3109e3238e46145ee352edba6506869f3)
 
 </details>
 
