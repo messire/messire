@@ -21,12 +21,13 @@
 <img src="assets/03-professional-adaptive.c460f6e83ead782c.svg" width="100%" alt="Professional operations" />
 <img src="assets/project-13-adaptive.292842f6d1bb7044.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
 <img src="assets/project-14-adaptive.6fb7a5f254df2f04.svg" width="49%" alt="PITCHY — Video-first matching of candidates and recruiters via professional pitches and challenges." />
-<img src="assets/04-telemetry-adaptive.4d3b3f7c2884609e.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
-<img src="assets/05-log-adaptive.4c53d2bb31e355bb.svg" width="100%" alt="Recent public commits" />
+<img src="assets/04-telemetry-adaptive.5ae33e3d0a68d9b8.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
+<img src="assets/05-log-adaptive.d53735119cb93ed1.svg" width="100%" alt="Recent public commits" />
 </div>
 
 <details><summary>Public commit links</summary>
 
+- [movie-library · 28d8474](https://github.com/messire/movie-library/commit/28d84741908d244e76899169d987c8b2831b0484)
 - [netrunner-deck · af81b7e](https://github.com/messire/netrunner-deck/commit/af81b7e7452677dcd12343c68bbc945301161738)
 - [netrunner-deck · 90eaf20](https://github.com/messire/netrunner-deck/commit/90eaf20b249e7da88c2e8a0b695b99a0134534e5)
 - [movie-library · ab40bf8](https://github.com/messire/movie-library/commit/ab40bf89fb4106245148b9deb247b4a00ecd7579)
@@ -36,13 +37,12 @@
 - [movie-library · 15d236c](https://github.com/messire/movie-library/commit/15d236c79424b3dc9a902d938ebe582a441bf622)
 - [movie-library · 1a1f04a](https://github.com/messire/movie-library/commit/1a1f04a05f04acc3b34f0a547715dcf30adfaa02)
 - [movie-library · d4dfdef](https://github.com/messire/movie-library/commit/d4dfdefbfe3cf87620fc84f253e39df425ec4009)
-- [movie-library · a7b4b07](https://github.com/messire/movie-library/commit/a7b4b072c6deaf57eabf13fb3a677d4149b19dc9)
 
 </details>
 
 <div align="center">
 <img src="assets/06-research-adaptive.2f54aa98f5f2ddaa.svg" width="100%" alt="Research Lab" />
-<img src="assets/07-network-adaptive.57ed6553ac9dcdff.svg" width="100%" alt="Network Map" />
+<img src="assets/07-network-adaptive.c5e35fb631c60c50.svg" width="100%" alt="Network Map" />
 </div>
 
 <!-- Dark banner; one adaptive SVG per panel with an internal light-mode palette. -->
