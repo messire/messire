@@ -19,9 +19,9 @@
 <img src="assets/project-11-adaptive.ad2fde44cee15a04.svg" width="49%" alt="FRIDAY — Persistent identity, episodic memory and rule-based personality evolution." />
 <a href="https://github.com/messire/netrunner-deck/tree/main/server"><img src="assets/project-12-adaptive.8a49f8a56634f92b.svg" width="49%" alt="NETRUNNER RUNTIME — Server-side agent sessions and execution workflows; part of Netrunner Deck." /></a>
 <img src="assets/03-professional-adaptive.c460f6e83ead782c.svg" width="100%" alt="Professional operations" />
-<img src="assets/project-13-adaptive.292842f6d1bb7044.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
+<img src="assets/project-13-adaptive.638481a9d529a052.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
 <img src="assets/project-14-adaptive.6fb7a5f254df2f04.svg" width="49%" alt="PITCHY — Video-first matching of candidates and recruiters via professional pitches and challenges." />
-<img src="assets/04-telemetry-adaptive.5ae33e3d0a68d9b8.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
+<img src="assets/04-telemetry-adaptive.ab74831e3fbb0357.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
 <img src="assets/05-log-adaptive.d53735119cb93ed1.svg" width="100%" alt="Recent public commits" />
 </div>
 
