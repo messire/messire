@@ -21,22 +21,22 @@
 <img src="assets/03-professional-adaptive.c460f6e83ead782c.svg" width="100%" alt="Professional operations" />
 <img src="assets/project-13-adaptive.785e60702947c09c.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
 <img src="assets/project-14-adaptive.6fb7a5f254df2f04.svg" width="49%" alt="PITCHY — Video-first matching of candidates and recruiters via professional pitches and challenges." />
-<img src="assets/04-telemetry-adaptive.e12a60b92171e78c.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
-<img src="assets/05-log-adaptive.d53735119cb93ed1.svg" width="100%" alt="Recent public commits" />
+<img src="assets/04-telemetry-adaptive.4addadae49c88df2.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
+<img src="assets/05-log-adaptive.fd454bc0c6eb1c6e.svg" width="100%" alt="Recent public commits" />
 </div>
 
 <details><summary>Public commit links</summary>
 
+- [netrunner-deck · 5b0310b](https://github.com/messire/netrunner-deck/commit/5b0310bdb3d9dd9ed59885268c60fb26e83e26ff)
+- [netrunner-deck · 9709c0a](https://github.com/messire/netrunner-deck/commit/9709c0a3327dce0fc8fcfe4e2ef3a47e96b84bf4)
+- [netrunner-deck · 74a4276](https://github.com/messire/netrunner-deck/commit/74a4276a91a4d7b15bb03cbac909e3906dba84cc)
+- [lupx-wallet · 59d31c4](https://github.com/messire/lupx-wallet/commit/59d31c4ea590804cd3051059fcc5566f08fb5af1)
+- [netrunner-deck · 3a780d6](https://github.com/messire/netrunner-deck/commit/3a780d63864f5616d2459156b9f6b122530fbd6a)
+- [netrunner-deck · 3bf9c32](https://github.com/messire/netrunner-deck/commit/3bf9c32ef804f46880de5bed0f2882ae5e23e9c0)
 - [movie-library · 28d8474](https://github.com/messire/movie-library/commit/28d84741908d244e76899169d987c8b2831b0484)
 - [netrunner-deck · af81b7e](https://github.com/messire/netrunner-deck/commit/af81b7e7452677dcd12343c68bbc945301161738)
 - [netrunner-deck · 90eaf20](https://github.com/messire/netrunner-deck/commit/90eaf20b249e7da88c2e8a0b695b99a0134534e5)
 - [movie-library · ab40bf8](https://github.com/messire/movie-library/commit/ab40bf89fb4106245148b9deb247b4a00ecd7579)
-- [movie-library · 617d63e](https://github.com/messire/movie-library/commit/617d63e56d2a93d25a59541672e2158db277bdfe)
-- [movie-library · 47a4c38](https://github.com/messire/movie-library/commit/47a4c38ad69736523bf7aa86b841a583bad6e9e8)
-- [movie-library · d2a04be](https://github.com/messire/movie-library/commit/d2a04be6a7f6ffec93ccbebaca1f6a82595ac423)
-- [movie-library · 15d236c](https://github.com/messire/movie-library/commit/15d236c79424b3dc9a902d938ebe582a441bf622)
-- [movie-library · 1a1f04a](https://github.com/messire/movie-library/commit/1a1f04a05f04acc3b34f0a547715dcf30adfaa02)
-- [movie-library · d4dfdef](https://github.com/messire/movie-library/commit/d4dfdefbfe3cf87620fc84f253e39df425ec4009)
 
 </details>
 
