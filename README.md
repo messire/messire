@@ -19,30 +19,30 @@
 <img src="assets/project-11-adaptive.ad2fde44cee15a04.svg" width="49%" alt="FRIDAY — Persistent identity, episodic memory and rule-based personality evolution." />
 <a href="https://github.com/messire/netrunner-deck/tree/main/server"><img src="assets/project-12-adaptive.8a49f8a56634f92b.svg" width="49%" alt="NETRUNNER RUNTIME — Server-side agent sessions and execution workflows; part of Netrunner Deck." /></a>
 <img src="assets/03-professional-adaptive.c460f6e83ead782c.svg" width="100%" alt="Professional operations" />
-<img src="assets/project-13-adaptive.785e60702947c09c.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
+<img src="assets/project-13-adaptive.c3052e7ec44ca9b8.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
 <img src="assets/project-14-adaptive.6fb7a5f254df2f04.svg" width="49%" alt="PITCHY — Video-first matching of candidates and recruiters via professional pitches and challenges." />
-<img src="assets/04-telemetry-adaptive.1750fe421649c3c1.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
-<img src="assets/05-log-adaptive.6012cb60e7ad0de3.svg" width="100%" alt="Recent public commits" />
+<img src="assets/04-telemetry-adaptive.f23dc1dbe1af4f3b.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
+<img src="assets/05-log-adaptive.b4e4cfd19f2b5921.svg" width="100%" alt="Recent public commits" />
 </div>
 
 <details><summary>Public commit links</summary>
 
+- [movie-library · 2f1aec2](https://github.com/messire/movie-library/commit/2f1aec24831d8346dd0a33f52ce3658d854ecbd3)
+- [reclaim · af23b4f](https://github.com/messire/reclaim/commit/af23b4f5de2c0ac80ff3e42ca4a21b180d86beff)
+- [netrunner-deck · 6fd2bae](https://github.com/messire/netrunner-deck/commit/6fd2bae8344e1f9fde372bd27324cc063bb1517f)
+- [netrunner-deck · 99693cd](https://github.com/messire/netrunner-deck/commit/99693cdae8a9e406e94464cacd7121bacce2d8ee)
+- [desktop-organizer · 6f0193d](https://github.com/messire/desktop-organizer/commit/6f0193dde5f5790f1b674f0c661b3675b196c00e)
+- [movie-library · e9ddf1d](https://github.com/messire/movie-library/commit/e9ddf1dd7edeb0860f6941835b32640136194770)
+- [desktop-organizer · 6841314](https://github.com/messire/desktop-organizer/commit/68413144509f87bcd8b4627eea05c2c83d408f28)
+- [netrunner-deck · 275f808](https://github.com/messire/netrunner-deck/commit/275f80835b22f546fafd62e40d21ae48b5c09516)
+- [netrunner-deck · 1ab211e](https://github.com/messire/netrunner-deck/commit/1ab211ec90d23ab92f1d7dac833164790ee2dfc7)
 - [lupx-wallet · b21e170](https://github.com/messire/lupx-wallet/commit/b21e170171d85393ee48d6b32a0a35f803f170ac)
-- [desktop-organizer · d4066aa](https://github.com/messire/desktop-organizer/commit/d4066aa659e6d9c008936a0c726fa6f0d949d332)
-- [netrunner-deck · 5b0310b](https://github.com/messire/netrunner-deck/commit/5b0310bdb3d9dd9ed59885268c60fb26e83e26ff)
-- [netrunner-deck · 9709c0a](https://github.com/messire/netrunner-deck/commit/9709c0a3327dce0fc8fcfe4e2ef3a47e96b84bf4)
-- [netrunner-deck · 74a4276](https://github.com/messire/netrunner-deck/commit/74a4276a91a4d7b15bb03cbac909e3906dba84cc)
-- [lupx-wallet · 59d31c4](https://github.com/messire/lupx-wallet/commit/59d31c4ea590804cd3051059fcc5566f08fb5af1)
-- [netrunner-deck · 3a780d6](https://github.com/messire/netrunner-deck/commit/3a780d63864f5616d2459156b9f6b122530fbd6a)
-- [netrunner-deck · 3bf9c32](https://github.com/messire/netrunner-deck/commit/3bf9c32ef804f46880de5bed0f2882ae5e23e9c0)
-- [movie-library · 28d8474](https://github.com/messire/movie-library/commit/28d84741908d244e76899169d987c8b2831b0484)
-- [netrunner-deck · af81b7e](https://github.com/messire/netrunner-deck/commit/af81b7e7452677dcd12343c68bbc945301161738)
 
 </details>
 
 <div align="center">
 <img src="assets/06-research-adaptive.2f54aa98f5f2ddaa.svg" width="100%" alt="Research Lab" />
-<img src="assets/07-network-adaptive.0c73d63c795dadb7.svg" width="100%" alt="Network Map" />
+<img src="assets/07-network-adaptive.670d877afd77fd42.svg" width="100%" alt="Network Map" />
 </div>
 
 <!-- Dark banner; one adaptive SVG per panel with an internal light-mode palette. -->
