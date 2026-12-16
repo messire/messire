@@ -19,30 +19,30 @@
 <img src="assets/project-11-adaptive.ad2fde44cee15a04.svg" width="49%" alt="FRIDAY — Persistent identity, episodic memory and rule-based personality evolution." />
 <a href="https://github.com/messire/netrunner-deck/tree/main/server"><img src="assets/project-12-adaptive.8a49f8a56634f92b.svg" width="49%" alt="NETRUNNER RUNTIME — Server-side agent sessions and execution workflows; part of Netrunner Deck." /></a>
 <img src="assets/03-professional-adaptive.c460f6e83ead782c.svg" width="100%" alt="Professional operations" />
-<img src="assets/project-13-adaptive.c3052e7ec44ca9b8.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
+<img src="assets/project-13-adaptive.c5380cfd43197f21.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
 <img src="assets/project-14-adaptive.6fb7a5f254df2f04.svg" width="49%" alt="PITCHY — Video-first matching of candidates and recruiters via professional pitches and challenges." />
-<img src="assets/04-telemetry-adaptive.f23dc1dbe1af4f3b.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
-<img src="assets/05-log-adaptive.b4e4cfd19f2b5921.svg" width="100%" alt="Recent public commits" />
+<img src="assets/04-telemetry-adaptive.f299e44b7e45e0f8.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
+<img src="assets/05-log-adaptive.8bc9d09e82ae5cae.svg" width="100%" alt="Recent public commits" />
 </div>
 
 <details><summary>Public commit links</summary>
 
+- [netrunner-deck · 31c2e56](https://github.com/messire/netrunner-deck/commit/31c2e568476515ceba9a28f53facc9d2c3135304)
+- [netrunner-deck · 8e44349](https://github.com/messire/netrunner-deck/commit/8e44349a87771bef2cfecfbe685a1f942b0d8fd8)
+- [netrunner-deck · af7a1a7](https://github.com/messire/netrunner-deck/commit/af7a1a7039d4eeb17e1f007535888ac91e6e2030)
+- [netrunner-deck · c2ebac4](https://github.com/messire/netrunner-deck/commit/c2ebac484c6ea33a7c84a726f5d2ff90a024f340)
+- [netrunner-deck · 0e37022](https://github.com/messire/netrunner-deck/commit/0e37022c1afa5f68ca434bd0335265cf3432ffad)
 - [movie-library · 2f1aec2](https://github.com/messire/movie-library/commit/2f1aec24831d8346dd0a33f52ce3658d854ecbd3)
 - [reclaim · af23b4f](https://github.com/messire/reclaim/commit/af23b4f5de2c0ac80ff3e42ca4a21b180d86beff)
 - [netrunner-deck · 6fd2bae](https://github.com/messire/netrunner-deck/commit/6fd2bae8344e1f9fde372bd27324cc063bb1517f)
 - [netrunner-deck · 99693cd](https://github.com/messire/netrunner-deck/commit/99693cdae8a9e406e94464cacd7121bacce2d8ee)
 - [desktop-organizer · 6f0193d](https://github.com/messire/desktop-organizer/commit/6f0193dde5f5790f1b674f0c661b3675b196c00e)
-- [movie-library · e9ddf1d](https://github.com/messire/movie-library/commit/e9ddf1dd7edeb0860f6941835b32640136194770)
-- [desktop-organizer · 6841314](https://github.com/messire/desktop-organizer/commit/68413144509f87bcd8b4627eea05c2c83d408f28)
-- [netrunner-deck · 275f808](https://github.com/messire/netrunner-deck/commit/275f80835b22f546fafd62e40d21ae48b5c09516)
-- [netrunner-deck · 1ab211e](https://github.com/messire/netrunner-deck/commit/1ab211ec90d23ab92f1d7dac833164790ee2dfc7)
-- [lupx-wallet · b21e170](https://github.com/messire/lupx-wallet/commit/b21e170171d85393ee48d6b32a0a35f803f170ac)
 
 </details>
 
 <div align="center">
 <img src="assets/06-research-adaptive.2f54aa98f5f2ddaa.svg" width="100%" alt="Research Lab" />
-<img src="assets/07-network-adaptive.670d877afd77fd42.svg" width="100%" alt="Network Map" />
+<img src="assets/07-network-adaptive.797c325fa0d186b0.svg" width="100%" alt="Network Map" />
 </div>
 
 <!-- Dark banner; one adaptive SVG per panel with an internal light-mode palette. -->
