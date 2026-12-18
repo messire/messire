@@ -19,14 +19,15 @@
 <img src="assets/project-11-adaptive.ad2fde44cee15a04.svg" width="49%" alt="FRIDAY — Persistent identity, episodic memory and rule-based personality evolution." />
 <a href="https://github.com/messire/netrunner-deck/tree/main/server"><img src="assets/project-12-adaptive.8a49f8a56634f92b.svg" width="49%" alt="NETRUNNER RUNTIME — Server-side agent sessions and execution workflows; part of Netrunner Deck." /></a>
 <img src="assets/03-professional-adaptive.c460f6e83ead782c.svg" width="100%" alt="Professional operations" />
-<img src="assets/project-13-adaptive.ce79a45bbc5a11a7.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
+<img src="assets/project-13-adaptive.d5c05d50f49631ea.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
 <img src="assets/project-14-adaptive.6fb7a5f254df2f04.svg" width="49%" alt="PITCHY — Video-first matching of candidates and recruiters via professional pitches and challenges." />
-<img src="assets/04-telemetry-adaptive.ada33ec527510c61.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
-<img src="assets/05-log-adaptive.fbcbeb3be28281ec.svg" width="100%" alt="Recent public commits" />
+<img src="assets/04-telemetry-adaptive.10c4a3372dd528f7.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
+<img src="assets/05-log-adaptive.ca011ec545c187f8.svg" width="100%" alt="Recent public commits" />
 </div>
 
 <details><summary>Public commit links</summary>
 
+- [netrunner-deck · d2d13a8](https://github.com/messire/netrunner-deck/commit/d2d13a8eeda0d1fc7c75e17c77cc51a1f3edd6a8)
 - [netrunner-deck · 21f5b38](https://github.com/messire/netrunner-deck/commit/21f5b38fa6d98c4f6879f187068f8ea6eb4b2613)
 - [lupx-wallet · c36a8d2](https://github.com/messire/lupx-wallet/commit/c36a8d22e58c766c7536ff941f72410c61056b04)
 - [lupx-wallet · 0837643](https://github.com/messire/lupx-wallet/commit/0837643ef304f5ae9f790cf2f6da282c1f47d59e)
@@ -36,7 +37,6 @@
 - [netrunner-deck · c2ebac4](https://github.com/messire/netrunner-deck/commit/c2ebac484c6ea33a7c84a726f5d2ff90a024f340)
 - [netrunner-deck · 0e37022](https://github.com/messire/netrunner-deck/commit/0e37022c1afa5f68ca434bd0335265cf3432ffad)
 - [movie-library · 2f1aec2](https://github.com/messire/movie-library/commit/2f1aec24831d8346dd0a33f52ce3658d854ecbd3)
-- [reclaim · af23b4f](https://github.com/messire/reclaim/commit/af23b4f5de2c0ac80ff3e42ca4a21b180d86beff)
 
 </details>
 
