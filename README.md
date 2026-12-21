@@ -21,7 +21,7 @@
 <img src="assets/03-professional-adaptive.c460f6e83ead782c.svg" width="100%" alt="Professional operations" />
 <img src="assets/project-13-adaptive.502bcf1aca38bb55.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
 <img src="assets/project-14-adaptive.6fb7a5f254df2f04.svg" width="49%" alt="PITCHY — Video-first matching of candidates and recruiters via professional pitches and challenges." />
-<img src="assets/04-telemetry-adaptive.d4a8d654b7c68e8a.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
+<img src="assets/04-telemetry-adaptive.40759116892d5ab0.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
 <img src="assets/05-log-adaptive.ca011ec545c187f8.svg" width="100%" alt="Recent public commits" />
 </div>
 
@@ -42,7 +42,7 @@
 
 <div align="center">
 <img src="assets/06-research-adaptive.2f54aa98f5f2ddaa.svg" width="100%" alt="Research Lab" />
-<img src="assets/07-network-adaptive.0c7a729ee197b12a.svg" width="100%" alt="Network Map" />
+<img src="assets/07-network-adaptive.b16c7bc93fb0269c.svg" width="100%" alt="Network Map" />
 </div>
 
 <!-- Dark banner; one adaptive SVG per panel with an internal light-mode palette. -->
