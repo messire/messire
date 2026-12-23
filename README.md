@@ -21,22 +21,22 @@
 <img src="assets/03-professional-adaptive.c460f6e83ead782c.svg" width="100%" alt="Professional operations" />
 <img src="assets/project-13-adaptive.04894ba0f5356d06.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
 <img src="assets/project-14-adaptive.6fb7a5f254df2f04.svg" width="49%" alt="PITCHY — Video-first matching of candidates and recruiters via professional pitches and challenges." />
-<img src="assets/04-telemetry-adaptive.c053fad6784d4b04.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
-<img src="assets/05-log-adaptive.60f52e037994e114.svg" width="100%" alt="Recent public commits" />
+<img src="assets/04-telemetry-adaptive.cc136ed5df044d65.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
+<img src="assets/05-log-adaptive.eee20bb574399617.svg" width="100%" alt="Recent public commits" />
 </div>
 
 <details><summary>Public commit links</summary>
 
+- [netrunner-deck · 75310ae](https://github.com/messire/netrunner-deck/commit/75310aecbd96929d0d2b69a67f400f554ed3fb99)
+- [netrunner-deck · 5dd0a85](https://github.com/messire/netrunner-deck/commit/5dd0a85f96c544ee9ce5913779d7a4b2ed0bcfc9)
+- [netrunner-deck · 372c5f1](https://github.com/messire/netrunner-deck/commit/372c5f1a6ac002dade273d36e56fc4ca6fc8b497)
+- [netrunner-deck · 06541fa](https://github.com/messire/netrunner-deck/commit/06541fa2f39678b7ac61445bd3461f1b43b963a3)
+- [netrunner-deck · eb8437a](https://github.com/messire/netrunner-deck/commit/eb8437a3202dcf4e1745db3cd8a9a5825ad83c1e)
 - [lupx-wallet · 125c875](https://github.com/messire/lupx-wallet/commit/125c875b63b516841b2a526eb310da003678b1b1)
 - [netrunner-deck · b2879ec](https://github.com/messire/netrunner-deck/commit/b2879ece36d462eff937c21c48747ed0f1eb11c5)
 - [netrunner-deck · d5d9e84](https://github.com/messire/netrunner-deck/commit/d5d9e8487f842d91035ee4c5d2c190587894e6bb)
 - [netrunner-deck · b42cbb0](https://github.com/messire/netrunner-deck/commit/b42cbb01440cbb79404e02398171c6820d9f8fb9)
 - [netrunner-deck · 506b0f7](https://github.com/messire/netrunner-deck/commit/506b0f74bae188f7ad6c951e0cac6f2da7c85839)
-- [netrunner-deck · d5b7f82](https://github.com/messire/netrunner-deck/commit/d5b7f82dcdafcf84f03008ab59f60b710c167689)
-- [netrunner-deck · 09a1a41](https://github.com/messire/netrunner-deck/commit/09a1a41f8ab426f53066ba058b7abb09d1a796e8)
-- [netrunner-deck · 3f00bb4](https://github.com/messire/netrunner-deck/commit/3f00bb457db104fbaf070d40385f693c3aa16155)
-- [netrunner-deck · d1a16b9](https://github.com/messire/netrunner-deck/commit/d1a16b9783254d47a8ae5b92e65fd2cfd43782e6)
-- [netrunner-deck · 1e6b03f](https://github.com/messire/netrunner-deck/commit/1e6b03fef182e87283a9931868eee727ac6836cf)
 
 </details>
 
