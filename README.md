@@ -21,7 +21,7 @@
 <img src="assets/03-professional-adaptive.c460f6e83ead782c.svg" width="100%" alt="Professional operations" />
 <img src="assets/project-13-adaptive.cb1ba61906a2274e.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
 <img src="assets/project-14-adaptive.6fb7a5f254df2f04.svg" width="49%" alt="PITCHY — Video-first matching of candidates and recruiters via professional pitches and challenges." />
-<img src="assets/04-telemetry-adaptive.0cebbff6d8d462fc.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
+<img src="assets/04-telemetry-adaptive.749da8b22421c152.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
 <img src="assets/05-log-adaptive.eee20bb574399617.svg" width="100%" alt="Recent public commits" />
 </div>
 
