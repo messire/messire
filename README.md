@@ -21,12 +21,13 @@
 <img src="assets/03-professional-adaptive.c460f6e83ead782c.svg" width="100%" alt="Professional operations" />
 <img src="assets/project-13-adaptive.91c16c33fafea089.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
 <img src="assets/project-14-adaptive.6fb7a5f254df2f04.svg" width="49%" alt="PITCHY — Video-first matching of candidates and recruiters via professional pitches and challenges." />
-<img src="assets/04-telemetry-adaptive.3550806b5c6d1619.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
-<img src="assets/05-log-adaptive.541ddc8d86f3f19e.svg" width="100%" alt="Recent public commits" />
+<img src="assets/04-telemetry-adaptive.ed1ab586d957bd59.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
+<img src="assets/05-log-adaptive.d653871f09fd81f2.svg" width="100%" alt="Recent public commits" />
 </div>
 
 <details><summary>Public commit links</summary>
 
+- [lupx-wallet · 48af3e6](https://github.com/messire/lupx-wallet/commit/48af3e690243676e5268dfa6925ed2a87382cef4)
 - [lupx-wallet · 8deee3b](https://github.com/messire/lupx-wallet/commit/8deee3b0738e185e7dde81051097e5d2478310db)
 - [netrunner-deck · 6a3f1b9](https://github.com/messire/netrunner-deck/commit/6a3f1b99e8b71937859b3aa34dfc73c2da3c37e3)
 - [netrunner-deck · 6fdc604](https://github.com/messire/netrunner-deck/commit/6fdc604a049dbb97e2f134aa64cab0d1014d2b92)
@@ -36,7 +37,6 @@
 - [netrunner-deck · 370964e](https://github.com/messire/netrunner-deck/commit/370964ef284ad73aba669544fa3d839b443370b1)
 - [netrunner-deck · a14cd36](https://github.com/messire/netrunner-deck/commit/a14cd36b056038be245bbc2c93b39fd39e9fe5d8)
 - [netrunner-deck · 7e96a53](https://github.com/messire/netrunner-deck/commit/7e96a534cdd538803a8d49d310864c82be544b64)
-- [netrunner-deck · e94d489](https://github.com/messire/netrunner-deck/commit/e94d489810e6e42691fbef912d93d764fcadb18a)
 
 </details>
 
