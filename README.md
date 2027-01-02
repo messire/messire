@@ -19,30 +19,30 @@
 <img src="assets/project-11-adaptive.ad2fde44cee15a04.svg" width="49%" alt="FRIDAY — Persistent identity, episodic memory and rule-based personality evolution." />
 <a href="https://github.com/messire/netrunner-deck/tree/main/server"><img src="assets/project-12-adaptive.8a49f8a56634f92b.svg" width="49%" alt="NETRUNNER RUNTIME — Server-side agent sessions and execution workflows; part of Netrunner Deck." /></a>
 <img src="assets/03-professional-adaptive.c460f6e83ead782c.svg" width="100%" alt="Professional operations" />
-<img src="assets/project-13-adaptive.91c16c33fafea089.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
+<img src="assets/project-13-adaptive.2d306ae48702e5c4.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
 <img src="assets/project-14-adaptive.6fb7a5f254df2f04.svg" width="49%" alt="PITCHY — Video-first matching of candidates and recruiters via professional pitches and challenges." />
-<img src="assets/04-telemetry-adaptive.697eabb61b9eef8e.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
-<img src="assets/05-log-adaptive.8911e1e166c02048.svg" width="100%" alt="Recent public commits" />
+<img src="assets/04-telemetry-adaptive.4abb5df714c55209.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
+<img src="assets/05-log-adaptive.1b6b46d6851bdebd.svg" width="100%" alt="Recent public commits" />
 </div>
 
 <details><summary>Public commit links</summary>
 
-- [lupx-wallet · c770f0e](https://github.com/messire/lupx-wallet/commit/c770f0edc2e978f8f8d0869981337a69372051b9)
-- [lupx-wallet · 8c4e3d9](https://github.com/messire/lupx-wallet/commit/8c4e3d9bf937286f704dd474ba396ba7316f013e)
-- [lupx-wallet · 1a45b4e](https://github.com/messire/lupx-wallet/commit/1a45b4ef3810ff3944fcb5608cb1d5b3638aa08b)
-- [lupx-wallet · 28743e8](https://github.com/messire/lupx-wallet/commit/28743e8d1368716e2c402d6af97995715c1cc0a8)
-- [lupx-wallet · 7fab656](https://github.com/messire/lupx-wallet/commit/7fab656045a1fbed696b3aa630e48fbc16d779ed)
-- [lupx-wallet · 1d98546](https://github.com/messire/lupx-wallet/commit/1d98546fed927b54a3e5be6b2392ef3bfbf99971)
-- [lupx-wallet · 61160e4](https://github.com/messire/lupx-wallet/commit/61160e400fcdc361f5f8ba75a70c0c9148467a8d)
-- [netrunner-deck · ae65d86](https://github.com/messire/netrunner-deck/commit/ae65d86df37e77faeb72038139ebf0ad503c535f)
-- [netrunner-deck · 2d54740](https://github.com/messire/netrunner-deck/commit/2d54740f6b23004d4911cd2d1c70f2f3d90e2deb)
-- [netrunner-deck · 6a3f1b9](https://github.com/messire/netrunner-deck/commit/6a3f1b99e8b71937859b3aa34dfc73c2da3c37e3)
+- [lupx-wallet · d75a669](https://github.com/messire/lupx-wallet/commit/d75a669634b9894a592c93c08f24dea3eaa45bf3)
+- [lupx-wallet · 0e29205](https://github.com/messire/lupx-wallet/commit/0e292055d9c8e32ab1766fdd0d7f137fd176c3b2)
+- [lupx-wallet · cc6d009](https://github.com/messire/lupx-wallet/commit/cc6d0099499bf8a049bef3b4e76461f22cafff76)
+- [lupx-wallet · ba0af8d](https://github.com/messire/lupx-wallet/commit/ba0af8d2a1e21e8542addeedc268ab9deff174d9)
+- [lupx-wallet · 60651ee](https://github.com/messire/lupx-wallet/commit/60651ee8ae9bea6dc2521ccb997ce2edab33590b)
+- [lupx-wallet · 1bac627](https://github.com/messire/lupx-wallet/commit/1bac627a1e7825c6ed26b569950a9a74ec3665a9)
+- [lupx-wallet · c32246b](https://github.com/messire/lupx-wallet/commit/c32246b1682633428a264342e5504d104ef07aff)
+- [lupx-wallet · 47e1f2d](https://github.com/messire/lupx-wallet/commit/47e1f2df767f35e3f12d4d706575e6ab024dfc96)
+- [lupx-wallet · eedc6c3](https://github.com/messire/lupx-wallet/commit/eedc6c349bc1f29e30d7d3f143c9f3a4c9257d57)
+- [lupx-wallet · 428f206](https://github.com/messire/lupx-wallet/commit/428f2061dcae4a94912756f583457f5287369ded)
 
 </details>
 
 <div align="center">
 <img src="assets/06-research-adaptive.2f54aa98f5f2ddaa.svg" width="100%" alt="Research Lab" />
-<img src="assets/07-network-adaptive.b1a8f68c3497b9d4.svg" width="100%" alt="Network Map" />
+<img src="assets/07-network-adaptive.a760f586f1011d99.svg" width="100%" alt="Network Map" />
 </div>
 
 <!-- Dark banner; one adaptive SVG per panel with an internal light-mode palette. -->
