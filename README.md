@@ -21,22 +21,22 @@
 <img src="assets/03-professional-adaptive.c460f6e83ead782c.svg" width="100%" alt="Professional operations" />
 <img src="assets/project-13-adaptive.91c16c33fafea089.svg" width="49%" alt="INCIDENT RESPONDER — AI-assisted incident investigation, correlation, deduplication and remediation." />
 <img src="assets/project-14-adaptive.6fb7a5f254df2f04.svg" width="49%" alt="PITCHY — Video-first matching of candidates and recruiters via professional pitches and challenges." />
-<img src="assets/04-telemetry-adaptive.ed1ab586d957bd59.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
-<img src="assets/05-log-adaptive.d653871f09fd81f2.svg" width="100%" alt="Recent public commits" />
+<img src="assets/04-telemetry-adaptive.697eabb61b9eef8e.svg" width="100%" alt="System telemetry — aggregate GitHub data, automatically refreshed" />
+<img src="assets/05-log-adaptive.8911e1e166c02048.svg" width="100%" alt="Recent public commits" />
 </div>
 
 <details><summary>Public commit links</summary>
 
-- [lupx-wallet · 48af3e6](https://github.com/messire/lupx-wallet/commit/48af3e690243676e5268dfa6925ed2a87382cef4)
-- [lupx-wallet · 8deee3b](https://github.com/messire/lupx-wallet/commit/8deee3b0738e185e7dde81051097e5d2478310db)
+- [lupx-wallet · c770f0e](https://github.com/messire/lupx-wallet/commit/c770f0edc2e978f8f8d0869981337a69372051b9)
+- [lupx-wallet · 8c4e3d9](https://github.com/messire/lupx-wallet/commit/8c4e3d9bf937286f704dd474ba396ba7316f013e)
+- [lupx-wallet · 1a45b4e](https://github.com/messire/lupx-wallet/commit/1a45b4ef3810ff3944fcb5608cb1d5b3638aa08b)
+- [lupx-wallet · 28743e8](https://github.com/messire/lupx-wallet/commit/28743e8d1368716e2c402d6af97995715c1cc0a8)
+- [lupx-wallet · 7fab656](https://github.com/messire/lupx-wallet/commit/7fab656045a1fbed696b3aa630e48fbc16d779ed)
+- [lupx-wallet · 1d98546](https://github.com/messire/lupx-wallet/commit/1d98546fed927b54a3e5be6b2392ef3bfbf99971)
+- [lupx-wallet · 61160e4](https://github.com/messire/lupx-wallet/commit/61160e400fcdc361f5f8ba75a70c0c9148467a8d)
+- [netrunner-deck · ae65d86](https://github.com/messire/netrunner-deck/commit/ae65d86df37e77faeb72038139ebf0ad503c535f)
+- [netrunner-deck · 2d54740](https://github.com/messire/netrunner-deck/commit/2d54740f6b23004d4911cd2d1c70f2f3d90e2deb)
 - [netrunner-deck · 6a3f1b9](https://github.com/messire/netrunner-deck/commit/6a3f1b99e8b71937859b3aa34dfc73c2da3c37e3)
-- [netrunner-deck · 6fdc604](https://github.com/messire/netrunner-deck/commit/6fdc604a049dbb97e2f134aa64cab0d1014d2b92)
-- [netrunner-deck · 2493e3a](https://github.com/messire/netrunner-deck/commit/2493e3acee55b23be0d49cb96b649a06efdc99bd)
-- [netrunner-deck · 3a4b7b8](https://github.com/messire/netrunner-deck/commit/3a4b7b8247d34533dd67e42fe367ec9a0d46d9bc)
-- [netrunner-deck · 0f055b3](https://github.com/messire/netrunner-deck/commit/0f055b3339e6f48d2b45d4acc75816161bc4d066)
-- [netrunner-deck · 370964e](https://github.com/messire/netrunner-deck/commit/370964ef284ad73aba669544fa3d839b443370b1)
-- [netrunner-deck · a14cd36](https://github.com/messire/netrunner-deck/commit/a14cd36b056038be245bbc2c93b39fd39e9fe5d8)
-- [netrunner-deck · 7e96a53](https://github.com/messire/netrunner-deck/commit/7e96a534cdd538803a8d49d310864c82be544b64)
 
 </details>
 
